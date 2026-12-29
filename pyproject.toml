@@ -1,0 +1,18 @@
+[project]
+name = "hybrid-rag-mcp"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-mcp-adapters>=0.3.2",
+    "mcp[cli]<2",
+]
+
+[tool.uv.workspace]
+members = [
+    "hybrid_rag_mcp",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
